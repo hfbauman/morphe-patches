@@ -15,7 +15,11 @@ Tap the button below, or manually add this repository URL to **Morphe Manager** 
 ## Patches list
 
 <!-- PATCHES_START -->
-#### A list of patches will automatically be generated here after the first release is published.
+> **[v1.0.0](https://github.com/hfbauman/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Colgate Connect**](PATCHES.md#colgate-connect-comcolgatehum) | 5 | `2.27.0` | [`com.colgate.hum`](https://play.google.com/store/apps/details?id=com.colgate.hum) |
 <!-- PATCHES_END -->
 
 ## Building locally

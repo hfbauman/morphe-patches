@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **6 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.2** (`dev`) · **7 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -25,5 +25,6 @@
 | Patch | Details |
 |---|---|
 | **Android Auto support** | Adds an Android Auto IoT CarAppService to control paired HotWired heated gear zones (Off, Low, Med, High, Max, and -1/+1 steps) directly from your Android Auto head unit. |
+| **Change package name** | Changes the HotWired package name (and optionally app label) so the patched app can be installed side-by-side with the official HotWired app.<br><sub>Options: Package name, App name</sub> |
 
 ---

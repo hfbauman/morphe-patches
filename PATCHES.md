@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **5 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **6 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -15,5 +15,15 @@
 | **Disable app retirement** | Disables the Dec 12, 2026 decommission kill-switch, local data wiper, and App Retirement nag popup. |
 | **Local database backup &amp; restore** | Replaces 'Email me my data' in Settings with a local .zip backup &amp; restore picker, and automatically mirrors databases to Android/data/&lt;pkg&gt;/files/backup/. |
 | **Offline backend fallback** | Passes API requests through while live servers are available, and seamlessly falls back to local mock responses when offline or after server shutdown. Supports initializing from exported profile data via patch options or Android/data/com.colgate.hum/files/seed.json.<br><sub>Options: Force offline mode, Offline profile email, Offline profile first name, +4 more</sub> |
+
+---
+
+## HotWired (com.hotwired.mec)
+
+**Supported versions:** `1.1.4`
+
+| Patch | Details |
+|---|---|
+| **Android Auto support** | Adds an Android Auto IoT CarAppService to control paired HotWired heated gear zones (Off, Low, Med, High, Max, and -1/+1 steps) directly from your Android Auto head unit. |
 
 ---

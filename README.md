@@ -1,6 +1,10 @@
-# Colgate Connect & Custom Morphe Patches
+# Custom Morphe Patches (Colgate Connect & HotWired)
 
-Custom Morphe patches by **hfbauman**, including offline survival, local backup/restore, custom branding, and side-by-side package renaming patches for **Colgate Connect** (`com.colgate.hum` `2.27.0`).
+Custom Morphe patches by **hfbauman**:
+- **Colgate Connect** (`com.colgate.hum` `2.27.0`): offline survival, local database backup/restore, custom branding, and side-by-side package renaming.
+- **HotWired** (`com.hotwired.mec` `1.1.4`): Android Auto IoT support (`CarAppService`) to control paired heated gear zones (Off, Low, Medium, High, Max, and `-1`/`+1` steps) directly from your Android Auto head unit.
+
+> **HotWired Android Auto note:** Because patched apps are sideloaded, enable **Unknown sources** in Android Auto (**Settings → tap Version 10× → Developer settings → Unknown sources**) so HotWired appears in Android Auto.
 
 ## How to use these patches
 
@@ -15,11 +19,12 @@ Tap the button below, or manually add this repository URL to **Morphe Manager** 
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/hfbauman/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0-dev.1](https://github.com/hfbauman/morphe-patches/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Colgate Connect**](PATCHES.md#colgate-connect-comcolgatehum) | 5 | `2.27.0` | [`com.colgate.hum`](https://play.google.com/store/apps/details?id=com.colgate.hum) |
+| 2 | [**HotWired**](PATCHES.md#hotwired-comhotwiredmec) | 1 | `1.1.4` | [`com.hotwired.mec`](https://play.google.com/store/apps/details?id=com.hotwired.mec) |
 <!-- PATCHES_END -->
 
 ## Building locally

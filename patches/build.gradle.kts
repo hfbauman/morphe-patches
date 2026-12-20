@@ -15,7 +15,7 @@ group = "com.hfbauman"
 patches {
     about {
         name = "hfbauman Morphe Patches"
-        description = "Custom Morphe patches including Colgate Connect offline survival patches"
+        description = "Custom Morphe patches for Colgate Connect (offline survival) and HotWired (Android Auto support)"
         source = "git@github.com:hfbauman/morphe-patches.git"
         author = "hfbauman"
         contact = "na"

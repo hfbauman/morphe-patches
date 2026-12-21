@@ -1,3 +1,9 @@
+## [1.1.0-dev.5](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.4...v1.1.0-dev.5) (2026-12-21)
+
+### 🚀 Updated App Support
+
+* **waze:** Add Waze 5.30.4.900 as an experimental target ([d97033a](https://github.com/hfbauman/morphe-patches/commit/d97033a46c5b0d9da3e205fcd66fd1fcf63fabc7))
+
 ## [1.1.0-dev.4](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2026-12-21)
 
 ### ✨ New Features

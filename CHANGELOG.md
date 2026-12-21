@@ -1,3 +1,9 @@
+## [1.1.0-dev.4](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2026-12-21)
+
+### ✨ New Features
+
+* **waze:** Allow any Waze version as an experimental target ([bea924f](https://github.com/hfbauman/morphe-patches/commit/bea924fef977d657d250006ed20ceb4825935ee8))
+
 ## [1.1.0-dev.3](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-21)
 
 ### ✨ New Features

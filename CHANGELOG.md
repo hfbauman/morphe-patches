@@ -1,3 +1,9 @@
+## [1.1.0-dev.3](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-21)
+
+### ✨ New Features
+
+* **waze:** Import Forsigh/waze-patches v0.30.79, add Change package name patch, and set up nightly upstream sync ([75206d4](https://github.com/hfbauman/morphe-patches/commit/75206d482dbe7ec054191c4ae67ab43d4d502685))
+
 ## [1.1.0-dev.2](https://github.com/hfbauman/morphe-patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-20)
 
 ### ✨ New Features

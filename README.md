@@ -1,10 +1,15 @@
-# Custom Morphe Patches (Colgate Connect & HotWired)
+# Custom Morphe Patches (Colgate Connect, HotWired & Waze)
 
 Custom Morphe patches by **hfbauman**:
 - **Colgate Connect** (`com.colgate.hum` `2.27.0`): offline survival, local database backup/restore, custom branding, and side-by-side package renaming.
-- **HotWired** (`com.hotwired.mec` `1.1.4`): Android Auto IoT support (`CarAppService`) to control paired heated gear zones (Off, Low, Medium, High, Max, and `-1`/`+1` steps) directly from your Android Auto head unit.
+- **HotWired** (`com.hotwired.mec` `1.1.4`): Android Auto IoT support (`CarAppService`) to control paired heated gear zones (Off, Low, Medium, High, Max, and `-1`/`+1` steps) directly from your Android Auto head unit, plus side-by-side package renaming.
+- **Waze** (`com.waze` `5.29.5.0`, experimental `5.30.0.0`): forked/imported from [Forsigh/waze-patches](https://github.com/Forsigh/waze-patches) (`v0.30.79`, GPLv3), adding an in-app settings panel, map & UI themes, speed cameras, Driving assistant, Android Auto enhancements, ad/telemetry removal, and more — plus a custom **Change package name** patch for side-by-side installation. Tracked automatically via nightly upstream sync against `Forsigh/waze-patches`.
 
-> **HotWired Android Auto note:** Because patched apps are sideloaded, enable **Unknown sources** in Android Auto (**Settings → tap Version 10× → Developer settings → Unknown sources**) so HotWired appears in Android Auto.
+> **Android Auto note (HotWired & Waze):** Because patched apps are sideloaded, enable **Unknown sources** in Android Auto (**Settings → tap Version 10× → Developer settings → Unknown sources**) — or install with Morphe Manager's **Install as Play Store** option — so patched apps appear in Android Auto.
+
+## Upstream Attribution & Credits
+
+- **Waze patches (`io.github.forsigh.waze` & `extensions/waze`)**: Upstream source from [Forsigh/waze-patches](https://github.com/Forsigh/waze-patches) (GPLv3), which itself builds on work by [@Raitofod](https://github.com/Raitofod), [Loupric/morphe-waze-music-patch](https://github.com/Loupric/morphe-waze-music-patch), [aaayd/waze-custom-patches](https://github.com/aaayd/waze-custom-patches), [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches), [bearinmindcat/morphe-patches](https://github.com/bearinmindcat/morphe-patches), and OpenStreetMap contributors (ODbL 1.0). See upstream's [CREDITS.md](https://github.com/Forsigh/waze-patches/blob/main/CREDITS.md) for full details.
 
 ## How to use these patches
 

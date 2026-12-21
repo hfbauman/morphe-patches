@@ -29,7 +29,7 @@ object WazeConstants {
         targets = listOf(
             AppTarget(version = "5.29.5.0", minSdk = 29),
             AppTarget(version = "5.30.0.0", minSdk = 29, isExperimental = true),
-            AppTarget(version = null, minSdk = 29, isExperimental = true),
+            AppTarget(version = "5.30.4.900", minSdk = 29, isExperimental = true),
         ),
     )
 
@@ -42,7 +42,7 @@ object WazeConstants {
         targets = listOf(
             AppTarget(version = "5.29.5.0", minSdk = 29),
             AppTarget(version = "5.30.0.0", minSdk = 29, isExperimental = true),
-            AppTarget(version = null, minSdk = 29, isExperimental = true),
+            AppTarget(version = "5.30.4.900", minSdk = 29, isExperimental = true),
         ),
     )
 }

@@ -15,7 +15,7 @@ group = "com.hfbauman"
 patches {
     about {
         name = "hfbauman Morphe Patches"
-        description = "Custom Morphe patches for Colgate Connect (offline survival), HotWired (Android Auto support), and Waze (forked from Forsigh/waze-patches)"
+        description = "Custom Morphe patches for Colgate Connect (offline survival), Google News (Custom Tabs & MicroG 8.0), HotWired (Android Auto support), and Waze (forked from Forsigh/waze-patches)"
         source = "git@github.com:hfbauman/morphe-patches.git"
         author = "hfbauman"
         contact = "na"

@@ -1,3 +1,9 @@
+## [1.3.0-dev.2](https://github.com/hfbauman/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-27)
+
+### ✨ New Features
+
+* **waze:** Add traffic-colored ETA on Android Auto patch ([2499920](https://github.com/hfbauman/morphe-patches/commit/24999209b72ee53723e7b2e857fcdaa81efe9cd3))
+
 ## [1.3.0-dev.1](https://github.com/hfbauman/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-25)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.1** (`dev`) · **53 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.2** (`dev`) · **54 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -87,6 +87,7 @@
 | **Stop signs on the map** | Shows OpenStreetMap stop signs on the map, offline. |
 | **Theme** | Picks the map theme for day and night.<br><sub>Options: Day theme, Night theme</sub> |
 | **Traffic meter** | Shows the traffic meter on the car screen. |
+| **Traffic-colored ETA on Android Auto** | Colors the Android Auto remaining time text (Green / Yellow / Red) based on traffic along the route, similar to Google Maps.<br><sub>Options: Clear traffic color, Traffic sensitivity, Debug logging</sub> |
 | **UI Themes** | Changes Waze's colours, separately for light and dark mode.<br><sub>Options: Light theme, Dark theme</sub> |
 | **Unlock driver moods** | Unlocks all moods on the device.<br><sub>Options: Keep my mood after a restart</sub> |
 | **YouTube Music as a Waze audio partner** | Lets Morphe and stock YouTube Music play through Waze's audio player. |

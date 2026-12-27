@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.3.0-dev.1",
+  "version": "1.3.0-dev.2",
   "patches": [
     {
       "name": "Accept AARE as car host",
@@ -2568,6 +2568,82 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Traffic-colored ETA on Android Auto",
+      "description": "Colors the Android Auto remaining time text (Green / Yellow / Red) based on traffic along the route, similar to Google Maps.",
+      "default": false,
+      "category": "Android Auto",
+      "compatiblePackages": [
+        {
+          "packageName": "com.waze",
+          "name": "Waze",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#33CCFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.29.5.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": "5.30.0.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": "5.30.4.900",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "clearTrafficColor",
+          "title": "Clear traffic color",
+          "description": "Color for ETA when traffic is clear/light. Green matches Google Maps; Default keeps Waze's stock text color.",
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "Green",
+          "values": {
+            "Green": "Green",
+            "Default": "Default"
+          }
+        },
+        {
+          "key": "sensitivity",
+          "title": "Traffic sensitivity",
+          "description": "Controls how much traffic delay turns the ETA yellow or red (Normal: ~2m/5-10m, Sensitive: ~1m/3-6m, Relaxed: ~4m/8-15m).",
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "Normal",
+          "values": {
+            "Normal": "Normal",
+            "Sensitive": "Sensitive",
+            "Relaxed": "Relaxed"
+          }
+        },
+        {
+          "key": "debugLogging",
+          "title": "Debug logging",
+          "description": "Logs route traffic state and ETA color decisions to logcat under tag WazeTrafficEta.",
+          "required": false,
+          "type": "boolean (Kotlin reflection is not available)",
+          "default": false,
+          "values": null
+        }
+      ]
     },
     {
       "name": "UI Themes",

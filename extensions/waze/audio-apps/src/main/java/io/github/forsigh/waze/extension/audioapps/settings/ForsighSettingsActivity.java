@@ -256,8 +256,19 @@ public final class ForsighSettingsActivity extends Activity {
 
         boolean showResume = feature("resume_drive_prompt");
         boolean showHideRecents = presentIds().contains("hide-recent-destinations");
-        if (showResume || showHideRecents) {
+        boolean showTrafficEta = metaFlag("com.hfbauman.feature.traffic_eta_color");
+        if (showResume || showHideRecents || showTrafficEta) {
             list.addView(section(Tr.t("Driving")));
+        }
+        if (showTrafficEta) {
+            list.addView(linkRow("Android Auto traffic ETA",
+                    "Color remaining time (Green / Yellow / Red) based on route traffic.",
+                    new Runnable() {
+                        @Override
+                        public void run() {
+                            launch("com.hfbauman.waze.extension.trafficeta.TrafficEtaSettingsActivity", 46, true);
+                        }
+                    }));
         }
         if (showResume) {
             list.addView(switchRow(Tr.t("Resume drive prompt"),
@@ -359,12 +370,16 @@ public final class ForsighSettingsActivity extends Activity {
     }
 
     private boolean feature(String name) {
+        return metaFlag("io.github.forsigh.feature." + name);
+    }
+
+    private boolean metaFlag(String key) {
         try {
             if (features == null) {
                 features = getPackageManager().getApplicationInfo(getPackageName(),
                         android.content.pm.PackageManager.GET_META_DATA).metaData;
             }
-            return features != null && features.getBoolean("io.github.forsigh.feature." + name);
+            return features != null && features.getBoolean(key);
         } catch (Throwable ignored) {
             return false;
         }

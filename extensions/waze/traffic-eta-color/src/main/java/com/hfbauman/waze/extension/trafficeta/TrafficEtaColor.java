@@ -1,5 +1,7 @@
 package com.hfbauman.waze.extension.trafficeta;
 
+import android.content.Context;
+import android.content.SharedPreferences;
 import android.util.Log;
 
 import androidx.car.app.model.CarColor;
@@ -20,6 +22,14 @@ import java.util.List;
 public final class TrafficEtaColor {
     private static final String TAG = "WazeTrafficEta";
     private static final Object LOCK = new Object();
+
+    public static final String PREFS_NAME = "waze_traffic_eta_prefs";
+    public static final String KEY_ENABLED = "enabled";
+    public static final String KEY_CLEAR_GREEN = "clear_green";
+    public static final String KEY_SENSITIVITY = "sensitivity";
+    public static final String KEY_DEBUG_LOGGING = "debug_logging";
+
+    private static volatile SharedPreferences cachedPrefs;
 
     private static boolean navigating;
     private static long routeTotalTimeSec;
@@ -76,19 +86,104 @@ public final class TrafficEtaColor {
     private TrafficEtaColor() {
     }
 
-    /** Replaced at patch time according to the clearTrafficColor option. */
-    private static boolean useGreenWhenClear() {
-        return true;
+    /** Hooked at the start of WazeMobileApplication.onCreate(). */
+    public static void init(Context context) {
+        try {
+            if (context != null) {
+                Context app = context.getApplicationContext();
+                if (app == null) {
+                    app = context;
+                }
+                cachedPrefs = app.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
+            }
+        } catch (Throwable ignored) {
+        }
     }
 
-    /** Replaced at patch time according to the sensitivity option. */
-    private static int sensitivityLevel() {
-        return TrafficEtaClassifier.SENSITIVITY_NORMAL;
+    /** Returns the backing SharedPreferences for the settings screen. */
+    public static SharedPreferences prefs(Context context) {
+        Context app = context.getApplicationContext();
+        if (app == null) {
+            app = context;
+        }
+        SharedPreferences p = app.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
+        cachedPrefs = p;
+        return p;
     }
 
-    /** Replaced at patch time according to the debugLogging option. */
-    private static boolean debugLoggingEnabled() {
-        return false;
+    private static SharedPreferences store() {
+        SharedPreferences current = cachedPrefs;
+        if (current != null) {
+            return current;
+        }
+        try {
+            Class<?> globals = Class.forName("android.app.AppGlobals");
+            Method get = globals.getMethod("getInitialApplication");
+            Object app = get.invoke(null);
+            if (app instanceof Context) {
+                SharedPreferences p = ((Context) app).getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
+                cachedPrefs = p;
+                return p;
+            }
+        } catch (Throwable ignored) {
+        }
+        return null;
+    }
+
+    /** Called by TrafficEtaSettingsActivity after updating any preference. */
+    public static void onSettingsChanged() {
+        synchronized (LOCK) {
+            lastLevel = TrafficEtaClassifier.LEVEL_CLEAR;
+            lastLoggedColor = null;
+        }
+    }
+
+    /** Live toggle: whether Android Auto ETA coloring is enabled. */
+    public static boolean isEnabled() {
+        try {
+            SharedPreferences p = store();
+            return p == null || p.getBoolean(KEY_ENABLED, true);
+        } catch (Throwable ignored) {
+            return true;
+        }
+    }
+
+    /** Live setting: whether clear/light traffic uses CarColor.GREEN (true) or stock DEFAULT (false). */
+    public static boolean useGreenWhenClear() {
+        try {
+            SharedPreferences p = store();
+            return p == null || p.getBoolean(KEY_CLEAR_GREEN, true);
+        } catch (Throwable ignored) {
+            return true;
+        }
+    }
+
+    /** Live setting: threshold sensitivity preset (0=Relaxed, 1=Normal, 2=Sensitive). */
+    public static int sensitivityLevel() {
+        try {
+            SharedPreferences p = store();
+            int val = p == null ? TrafficEtaClassifier.SENSITIVITY_NORMAL
+                    : p.getInt(KEY_SENSITIVITY, TrafficEtaClassifier.SENSITIVITY_NORMAL);
+            if (val < TrafficEtaClassifier.SENSITIVITY_RELAXED) {
+                return TrafficEtaClassifier.SENSITIVITY_RELAXED;
+            }
+            if (val > TrafficEtaClassifier.SENSITIVITY_SENSITIVE) {
+                return TrafficEtaClassifier.SENSITIVITY_SENSITIVE;
+            }
+            return val;
+        } catch (Throwable ignored) {
+            return TrafficEtaClassifier.SENSITIVITY_NORMAL;
+        }
+    }
+
+    /** Live setting: whether debug logging to logcat (tag WazeTrafficEta) is enabled. */
+    public static boolean debugLoggingEnabled() {
+        try {
+            SharedPreferences p = store();
+            return p != null && p.getBoolean(KEY_DEBUG_LOGGING, false);
+        } catch (Throwable ignored) {
+            return false;
+        }
     }
 
     /** Hooked at entry of ActiveNavigationRouteNativeManagerBase.onNavigationRouteChangedJNI(byte[]). */
@@ -273,6 +368,9 @@ public final class TrafficEtaColor {
     /** Hooked at entry of TravelEstimate.Builder.build(). */
     public static void applyColor(TravelEstimate.Builder builder) {
         if (builder == null) {
+            return;
+        }
+        if (!isEnabled()) {
             return;
         }
         try {

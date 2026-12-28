@@ -26,7 +26,7 @@ Tap the button below, or manually add this repository URL to **Morphe Manager** 
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0-dev.2](https://github.com/hfbauman/morphe-patches/releases/tag/v1.3.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**54 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.3.0-dev.3](https://github.com/hfbauman/morphe-patches/releases/tag/v1.3.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**54 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|

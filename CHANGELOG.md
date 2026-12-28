@@ -1,3 +1,9 @@
+## [1.3.0-dev.3](https://github.com/hfbauman/morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-28)
+
+### ✨ New Features
+
+* **waze:** Move Android Auto traffic ETA options into Waze in-app settings ([69bfacc](https://github.com/hfbauman/morphe-patches/commit/69bfaccd84964892a9c7b0a1e8da9a93da484afb))
+
 ## [1.3.0-dev.2](https://github.com/hfbauman/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-27)
 
 ### ✨ New Features

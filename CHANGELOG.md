@@ -1,3 +1,21 @@
+## [1.3.0-dev.3](https://github.com/hfbauman/morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-28)
+
+### ✨ New Features
+
+* **waze:** Move Android Auto traffic ETA options into Waze in-app settings ([69bfacc](https://github.com/hfbauman/morphe-patches/commit/69bfaccd84964892a9c7b0a1e8da9a93da484afb))
+
+## [1.3.0-dev.2](https://github.com/hfbauman/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-27)
+
+### ✨ New Features
+
+* **waze:** Add traffic-colored ETA on Android Auto patch ([2499920](https://github.com/hfbauman/morphe-patches/commit/24999209b72ee53723e7b2e857fcdaa81efe9cd3))
+
+## [1.3.0-dev.1](https://github.com/hfbauman/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-25)
+
+### ✨ New Features
+
+* **googlenews:** Import Google News patches and update for MicroG 8.0 and v5.172.0.1046319940 ([b962844](https://github.com/hfbauman/morphe-patches/commit/b96284403bb1947f5c2d80f95468c81a9c84c2e3))
+
 ## [1.2.0](https://github.com/hfbauman/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-25)
 
 ### ✨ New Features

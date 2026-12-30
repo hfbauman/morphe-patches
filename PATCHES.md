@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0** (`main`) · **51 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.3** (`dev`) · **54 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -15,6 +15,17 @@
 | **Disable app retirement** | Disables the Dec 12, 2026 decommission kill-switch, local data wiper, and App Retirement nag popup. |
 | **Local database backup &amp; restore** | Replaces 'Email me my data' in Settings with a local .zip backup &amp; restore picker, and automatically mirrors databases to Android/data/&lt;pkg&gt;/files/backup/. |
 | **Offline backend fallback** | Passes API requests through while live servers are available, and seamlessly falls back to local mock responses when offline or after server shutdown. Supports initializing from exported profile data via patch options or Android/data/com.colgate.hum/files/seed.json.<br><sub>Options: Force offline mode, Offline profile email, Offline profile first name, +4 more</sub> |
+
+---
+
+## Google News (com.google.android.apps.magazines)
+
+**Supported versions:** `5.172.0.1046319940`
+
+| Patch | Details |
+|---|---|
+| **Enable custom tabs** | Opens articles in your default browser using Custom Tabs. |
+| **MicroG support** | Allows Google News to run without root using Morphe MicroG 8.0 (app.morphe.android.gms) and a side-by-side package name.<br><sub>Options: Package name</sub> |
 
 ---
 
@@ -76,6 +87,7 @@
 | **Stop signs on the map** | Shows OpenStreetMap stop signs on the map, offline. |
 | **Theme** | Picks the map theme for day and night.<br><sub>Options: Day theme, Night theme</sub> |
 | **Traffic meter** | Shows the traffic meter on the car screen. |
+| **Traffic-colored ETA on Android Auto** | Colors the Android Auto remaining time text (Green / Yellow / Red) based on traffic along the route, similar to Google Maps. Configure in Settings &gt; Forsigh Patches. |
 | **UI Themes** | Changes Waze's colours, separately for light and dark mode.<br><sub>Options: Light theme, Dark theme</sub> |
 | **Unlock driver moods** | Unlocks all moods on the device.<br><sub>Options: Keep my mood after a restart</sub> |
 | **YouTube Music as a Waze audio partner** | Lets Morphe and stock YouTube Music play through Waze's audio player. |
